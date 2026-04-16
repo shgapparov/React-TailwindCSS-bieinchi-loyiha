@@ -3,17 +3,17 @@ import React from 'react'
 export default function Sherzod() {
   return (
     <div className=" h-screen items-center bg-gray-200 flex justify-center m-0 ">
-      <div className='w-200 h-156 text-[#006668] bg-[#EBF9FF] flex justify-center items-center flex-col gap-46 relative'>
+      <div className='w-200 h-167 text-[#006668] bg-[#EBF9FF] flex justify-center items-center flex-col gap-46 relative'>
         {/* headeri */}
-          <div className='w-full h-16 flex justify-between items-center px-13 py-6  shrink-0 m-0 absolute top-0 '  >
+          <div className='w-full h-16 flex justify-between items-center px-13 py-7  shrink-0 m-0 absolute top-0 '  >
             <div className=' hidden text-2xl md:block '><h1>Lucid-Horizon</h1></div>
             <div className='flex justify-center items-center gap-7  '>
               <a href="#">Discover</a>
               <a href="#">Search</a>
               <a href="#">Activity</a>
               <a href="#">Profile</a>
-              <img src="/button.svg" alt="rasm" />
-              <img src="/nastroyka.svg" alt="rasm" />
+              <img className=' hidden md:block' src="/button.svg" alt="rasm" />
+              <img  src="/nastroyka.svg" alt="rasm" />
             
             </div>
           </div>
